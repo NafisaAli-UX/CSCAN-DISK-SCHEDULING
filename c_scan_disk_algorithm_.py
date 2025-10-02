@@ -43,6 +43,4 @@ else:
         current = r
         seek_sequence.append(r)
 
-
-print("Seek sequence:", [head] + seek_sequence)
 print("Total seek operations:", total_seek)
